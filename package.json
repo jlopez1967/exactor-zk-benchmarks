@@ -1,0 +1,9 @@
+{
+  "name": "exactor-zk-benchmarks",
+  "private": true,
+  "description": "Reproducible Circom constraint benchmarks for Exactor ZK",
+  "type": "module",
+  "dependencies": {
+    "circom_runtime": "^0.1.0"
+  }
+}

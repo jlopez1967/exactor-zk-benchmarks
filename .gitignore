@@ -1,0 +1,6 @@
+node_modules/
+out-*/
+*_js/
+*.wasm
+*.r1cs
+*.sym
